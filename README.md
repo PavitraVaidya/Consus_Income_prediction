@@ -10,28 +10,28 @@ This project uses demographic and financial features to predict income levels. I
 Key Features: Age, Workclass, Education, Marital_status, Occupation, Relationship, Race, Sex, Capital_gain, Capital_loss, Hours_per_week, Native_country, Income
 
 ## 🔧 Data Preprocessing
-### - Handled missing values (? → NaN → removed)
-### - Encoded categorical variables using LabelEncoder
-### - Detected and removed outliers using IQR
-### - Scaled features with StandardScaler and PowerTransformer
-### - Visualized data with Seaborn: countplots, distribution plots, boxplots, pairplots, heatmaps
+#### - Handled missing values (? → NaN → removed)
+#### - Encoded categorical variables using LabelEncoder
+#### - Detected and removed outliers using IQR
+#### - Scaled features with StandardScaler and PowerTransformer
+#### - Visualized data with Seaborn: countplots, distribution plots, boxplots, pairplots, heatmaps
 
 ## 🧰 Machine Learning Models
 ### Tested multiple models to predict income:
-  ### - Logistic Regression
-  ### - Decision Tree
-  ### - Random Forest
-  ### - Gradient Boosting
-  ### - XGBoost
-  ### - Support Vector Machine (SVM)
+  #### - Logistic Regression
+  #### - Decision Tree
+  #### - Random Forest
+  #### - Gradient Boosting
+  #### - XGBoost
+  #### - Support Vector Machine (SVM)
 ### Techniques:
-  ### - Oversampling using SMOTE for imbalanced classes
-  ### - Model evaluation: Accuracy, Confusion Matrix, Classification Report, ROC Curves
-  ### - Hyperparameter tuning with GridSearchCV
+  #### - Oversampling using SMOTE for imbalanced classes
+  #### - Model evaluation: Accuracy, Confusion Matrix, Classification Report, ROC Curves
+  #### - Hyperparameter tuning with GridSearchCV
 
 ## 📈 Results
-### - High accuracy achieved across models
-### - Best-performing model saved for deployment:
+#### - High accuracy achieved across models
+#### - Best-performing model saved for deployment:
 ``` bash
 import joblib
 model = joblib.load('Census.pkl')
@@ -40,10 +40,10 @@ y_pred = model.predict(x_test)
 
 
 ## 📉 Visualizations
-### - Feature distributions & counts
-### - Correlation heatmaps
-### - Boxplots for outlier detection
-### - Pairplots to visualize relationships
+#### - Feature distributions & counts
+#### - Correlation heatmaps
+#### - Boxplots for outlier detection
+#### - Pairplots to visualize relationships
 
 
 ## ⚡ Quick Start
@@ -59,9 +59,9 @@ pip install -r requirements.txt
 
 ## 💡 Insights
 
-### - Education, Hours per week, and Capital gains are highly correlated with income
-### - Handling outliers and scaling significantly improves model performance
-### - Oversampling helps balance the dataset and improves prediction accuracy
+#### - Education, Hours per week, and Capital gains are highly correlated with income
+#### - Handling outliers and scaling significantly improves model performance
+#### - Oversampling helps balance the dataset and improves prediction accuracy
 
 ## 📂 Libraries Used
 pandas, numpy, matplotlib, seaborn, scikit-learn, xgboost, scikit-plot, joblib, statsmodels
