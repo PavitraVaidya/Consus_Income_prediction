@@ -66,4 +66,6 @@ pip install -r requirements.txt
 ## 📂 Libraries Used
 pandas, numpy, matplotlib, seaborn, scikit-learn, xgboost, scikit-plot, joblib, statsmodels
 
-
+## 📝 License
+MIT License © 2025
+You are free to use, modify, and distribute this project
